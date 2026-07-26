@@ -1,0 +1,1 @@
+ // Print statements, variables (including arrays), if statements (perhaps switch statements), for loops, while loops,, functions/methods, (perhaps how to format numbers/strings), bubble sort (for arrays), learn basic Java built in functions
